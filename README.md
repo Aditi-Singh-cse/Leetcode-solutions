@@ -16,6 +16,7 @@ My leetcode solutions
 | [0066-plus-one](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1952-three-divisors](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/1952-three-divisors) |

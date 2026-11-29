@@ -142,4 +142,8 @@ My leetcode solutions
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Aditi-Singh-cse/Leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
